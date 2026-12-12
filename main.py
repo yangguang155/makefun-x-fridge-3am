@@ -6,6 +6,8 @@ leftovers hold a secret meeting around a pickle-jar table while the milk
 stands guard and the cake pretends it was never touched.
 Writes /output/entry.png (800x600).
 """
+# A small scene renderer for the universal 3 a.m. fridge stare.
+# It draws the quiet glow, the leftovers, and the decision that never quite happens.
 import os, struct, zlib
 
 W, H = 800, 600
@@ -110,6 +112,7 @@ def write_png(path):
         f.write(png)
     return len(png)
 
+# Entry point: open the fridge door and render the scene as-is.
 def main():
     draw()
     os.makedirs("/output", exist_ok=True)

@@ -30,3 +30,7 @@ thumbnail size.
 Everything is drawn with rectangles, circles and ellipses on a raw pixel
 buffer, then encoded as PNG with zlib — no image libraries, fully offline
 and deterministic.
+
+## Notes
+
+This entry is built around a moment everyone recognizes but nobody plans. Keeping the scene minimal lets the fridge light do most of the storytelling.
